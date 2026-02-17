@@ -1,0 +1,2 @@
+# autoupdater_electronapp_releases
+Versiones publicas
